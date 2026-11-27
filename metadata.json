@@ -1,0 +1,6 @@
+{
+  "name": "Khan MediCare Clinic",
+  "description": "A premium, secure, AI-powered healthcare website, appointment booker, and patient-doctor portal for Khan MediCare Clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
